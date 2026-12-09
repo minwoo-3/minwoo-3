@@ -1,3 +1,5 @@
+盡人事待天命
+
 ## Open Source Contributions
 
 ### [NestJS](https://github.com/nestjs/nest)
