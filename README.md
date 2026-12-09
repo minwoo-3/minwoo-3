@@ -1,8 +1,15 @@
 ## Open Source Contributions
 
-| [nestjs/nest](https://github.com/nestjs/nest) | ![](https://img.shields.io/github/stars/nestjs/nest?style=flat-square&label=) | [feat(common): support uuid v1, v2, v6 and v8 in `ParseUUIDPipe`](https://github.com/nestjs/nest/pull/17904) | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
-| [nestjs/nest](https://github.com/nestjs/nest) | ![](https://img.shields.io/github/stars/nestjs/nest?style=flat-square&label=) | [fix(common): reject unsafe integers in `ParseIntPipe`](https://github.com/nestjs/nest/pull/17874) | ![open](https://img.shields.io/badge/open-1f883d?style=flat-square) |
-| [nestjs/throttler](https://github.com/nestjs/throttler) | ![](https://img.shields.io/github/stars/nestjs/throttler?style=flat-square&label=) | [fix(guard): respect explicit zero for limit, ttl, and blockDuration](https://github.com/nestjs/throttler/pull/2694) | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
-| [nestjs/docs.nestjs.com](https://github.com/nestjs/docs.nestjs.com) | ![](https://img.shields.io/github/stars/nestjs/docs.nestjs.com?style=flat-square&label=) | [docs(openapi): note enableVersioning/createDocument call order](https://github.com/nestjs/docs.nestjs.com/pull/3499) | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
-| [spring-petclinic/spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices) | ![](https://img.shields.io/github/stars/spring-petclinic/spring-petclinic-microservices?style=flat-square&label=) | [fix(workflows): avoid require('@actions/github') in triage-pr script](https://github.com/spring-petclinic/spring-petclinic-microservices/pull/556) | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
-| [spring-petclinic/spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices) | ![](https://img.shields.io/github/stars/spring-petclinic/spring-petclinic-microservices?style=flat-square&label=) | [Bump Grafana to 11.4.0 and Prometheus to v3.1.0](https://github.com/spring-petclinic/spring-petclinic-microservices/pull/555) | ![merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+### [NestJS](https://github.com/nestjs/nest)
+
+- `2026.09.29` · feat(common): support uuid v1, v2, v6 and v8 in `ParseUUIDPipe` ([#17904](https://github.com/nestjs/nest/pull/17904))
+- `2026.08.28` · docs(openapi): note enableVersioning/createDocument call order ([docs#3499](https://github.com/nestjs/docs.nestjs.com/pull/3499))
+
+### [nestjs/throttler](https://github.com/nestjs/throttler)
+
+- `2026.09.24` · fix(guard): respect explicit zero for limit, ttl, and blockDuration ([#2694](https://github.com/nestjs/throttler/pull/2694))
+
+### [spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices)
+
+- `2026.08.21` · fix(workflows): avoid require('@actions/github') in triage-pr script ([#556](https://github.com/spring-petclinic/spring-petclinic-microservices/pull/556))
+- `2026.08.21` · Bump Grafana to 11.4.0 and Prometheus to v3.1.0 ([#555](https://github.com/spring-petclinic/spring-petclinic-microservices/pull/555))
