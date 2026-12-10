@@ -2,13 +2,10 @@
 
 ## Open Source Contributions
 
-### [NestJS](https://github.com/nestjs/nest)
+### [NestJS](https://github.com/nestjs)
 
 - `2026.09.29` · feat(common): support uuid v1, v2, v6 and v8 in `ParseUUIDPipe` ([#17904](https://github.com/nestjs/nest/pull/17904))
 - `2026.08.28` · docs(openapi): note enableVersioning/createDocument call order ([docs#3499](https://github.com/nestjs/docs.nestjs.com/pull/3499))
-
-### [nestjs/throttler](https://github.com/nestjs/throttler)
-
 - `2026.09.24` · fix(guard): respect explicit zero for limit, ttl, and blockDuration ([#2694](https://github.com/nestjs/throttler/pull/2694))
 
 ### [spring-petclinic-microservices](https://github.com/spring-petclinic/spring-petclinic-microservices)
